@@ -1,0 +1,43 @@
+{
+  "name": "caturpulse",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CaturPulse — Penganalisis Catur Gratis & Offline berbasis Stockfish WASM",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "sync:stockfish": "node scripts/sync-stockfish.mjs",
+    "build:eco": "node scripts/build-eco.mjs",
+    "postinstall": "npm run sync:stockfish"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.2",
+    "@capacitor/haptics": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.2",
+    "@lichess-org/chessground": "^9.1.1",
+    "chess.js": "^1.4.0",
+    "dexie": "^4.0.11",
+    "lucide-react": "^0.475.0",
+    "react": "^19.3.1",
+    "react-chessboard": "^5.12.4",
+    "react-dom": "^19.3.1",
+    "stockfish": "^17.1.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/cli": "^6.2.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
